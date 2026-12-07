@@ -1,5 +1,5 @@
 ---
-title: "Schullogin/Bildungsserver: [ZIH-Ankündigung] Backbone-Router Sofware Update 07.12.2026"
+title: "Schullogin/Bildungsserver: [ZIH-Ankündigung] Backbone-Router Sofware Update 07.12.26.-09.12.26."
 date: 2026-12-07T09:00:00
 # resolved: true # field not needed for maintenance informational
 # resolvedWhen: 2026-12-07T09:00:00 # field not needed for maintenance informational
@@ -39,6 +39,9 @@ section: issue
 ---
 
 Das ZIH der TU-Dresden hat folgendes angekündigt:
-Die Backbone-Router bekommen am 07.12.2026 09:00 20:00 ein Software-Update.
+Die Backbone-Router bekommen an folgenden Tagen ein Software-Update:
+Mo. 07.12.: THA, MAR, TRE, LZR
+Di. 08.12.: WEB, CRT, ZEU, BAR
+Mi. 09.12.: Core
 Die Router sind jeweils als Paar ausgelegt und es wird immer nur einer der beiden Router upgedated und neugestartet.
 Allerdings hatten wir in der Vergangenheit häufiger den Fall, dass es beim Wiederzuschalten der TRE-Backbone-Router zu kurzen Unterbrechungen kam. Der Neustart erfolgt deshalb erst nach 17:00 Uhr.
