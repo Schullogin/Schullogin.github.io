@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Verfügbarkeit digitaler Dienste für Schulen in Sachsen//cState//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-07T0900--Schullogin_Bildungsserver_[ZIH-Ankuendigung]_Backbone-Router_Sofware_Update_07.12.2026.md@Schullogin.github.io
+DTSTAMP:20261207T090600Z
+DTSTART:20261207T090000Z
+DURATION:PT1H
+SUMMARY:Schullogin/Bildungsserver: [ZIH-Ankündigung] Backbone-Router Sofware Update 07.12.2026
+DESCRIPTION:Das ZIH der TU-Dresden hat folgendes angekündigt: Die Backbone-Router bekommen am 07.12.2026 09:00 20:00 ein Software-Update. Die Router sind jeweils als Paar ausgelegt und es wird immer nur einer der beiden Router upgedated und neugestartet. Allerdings hatten wir in der Vergangenheit häufiger den Fall\, dass es beim Wiederzuschalten der TRE-Backbone-Router zu kurzen Unterbrechungen kam. Der Neustart erfolgt deshalb erst nach 17:00 Uhr.\n
+URL:https://Schullogin.github.io/issues/2026-12-07t0900--schullogin_bildungsserver_zih-ankuendigung_backbone-router_sofware_update_07.12.2026/
+LOCATION:https://Schullogin.github.io
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
