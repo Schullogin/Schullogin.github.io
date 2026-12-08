@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Verfügbarkeit digitaler Dienste für Schulen in Sachsen//cState//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-08T0700--Schullogin_Bildungsserver_Wichtige_Sicherheitsupdates_&_kurzfristige_Einschraenkungen.md@Schullogin.github.io
+DTSTAMP:20261208T100104Z
+DTSTART:20261208T070000Z
+DURATION:PT1H
+SUMMARY:Schullogin/Bildungsserver: Wichtige Sicherheitsupdates & kurzfristige Einschränkungen
+DESCRIPTION:Aufgrund aktuell häufiger\, kritischer IT-Sicherheitslücken ist es notwendig\, Sicherheitsupdates am Sächsischen Bildungsserver zeitnah einzuspielen. Da dies nicht immer langfristig planbar ist\, kann es künftig häufiger zu kurzfristigen Unterbrechungen von Diensten kommen. Größere Maßnahmen werden nach Möglichkeit vorab auf dieser Statusseite angekündigt. Bei kurzfristig erforderlichen Sicherheitsupdates ist eine Vorankündigung jedoch nicht immer oder nur mit sehr kurzem Vorlauf möglich. Wir bitten Sie um Verständnis.\n
+URL:https://Schullogin.github.io/issues/2026-12-08t0700--schullogin_bildungsserver_wichtige_sicherheitsupdates__kurzfristige_einschraenkungen/
+LOCATION:https://Schullogin.github.io
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
