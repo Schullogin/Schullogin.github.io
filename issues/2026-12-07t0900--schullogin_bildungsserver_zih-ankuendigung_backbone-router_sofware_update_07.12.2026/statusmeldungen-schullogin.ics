@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-07T0900--Schullogin_Bildungsserver_[ZIH-Ankuendigung]_Backbone-Router_Sofware_Update_07.12.2026.md@Schullogin.github.io
-DTSTAMP:20261209T125535Z
+DTSTAMP:20261209T161549Z
 DTSTART:20261207T090000Z
 DURATION:PT1H
 SUMMARY:Schullogin/Bildungsserver: [ZIH-Ankündigung] Backbone-Router Sofware Update 07.12.26.-09.12.26.
