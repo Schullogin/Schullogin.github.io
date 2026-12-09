@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Verfügbarkeit digitaler Dienste für Schulen in Sachsen//cState//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-08T1800--AIS.chat_Zugriff_auf_AIS.chat_zeitweise_gestoert_(08.12.2026_-_09.12.2026).md@Schullogin.github.io
+DTSTAMP:20261209T100309Z
+DTSTART:20261208T180000Z
+DURATION:PT1H
+SUMMARY:AIS.chat: Zugriff auf AIS.chat zeitweise gestört (08.12.2026 - 09.12.2026)
+DESCRIPTION:AIS.chat war vom 08.12.2026\, 18:00 Uhr\, bis 09.12.2026\, 10:45 Uhr über Schullogin nicht erreichbar. Der Zugriff ist seit 10:45 Uhr wieder möglich\, der Fehler wurde behoben. Wir bitten\, die entstandenen Unannehmlichkeiten zu entschuldigen.\n
+URL:https://Schullogin.github.io/issues/2026-12-08t1800--ais.chat_zugriff_auf_ais.chat_zeitweise_gestoert_08.12.2026_-_09.12.2026/
+LOCATION:https://Schullogin.github.io
+CATEGORIES:DOWN
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
