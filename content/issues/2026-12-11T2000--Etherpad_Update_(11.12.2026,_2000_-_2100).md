@@ -1,17 +1,21 @@
 ---
-title: "Etherpad: Update (11.12.2026, 20:00 - 22:00) VERLÄNGERT "
+title: "Etherpad: Update (11.12.2026, 20:00 - 22:00) VERLÄNGERT"
 date: 2026-12-11T20:00:00
 # resolved: true # field not needed for maintenance informational
 # resolvedWhen: 2026-12-11T20:00:00 # field not needed for maintenance informational
 # severity: down # field not needed for maintenance informational
 informational: true # field makes issue look more like a blog post and removes any references to downtime length
-pin: true # Resolving: set to false
+pin: false # Resolving: set to false
 affected:
 - Etherpad
 section: issue
 ---
 
-## Update
+## Update 22:05 Uhr
+
+Update auf Etherpad Version 3.3.26 erfolgreich durchgeführt.
+
+## Update 20:56 Uhr
 
 Der Updatezeitraum wird verlängert durch ein kurzfristig erschienene Bugfix-Version von Etherpad. Wir prüfen die neue Version und installieren diese bei Kompatibilität bis 22:00 Uhr.
 
