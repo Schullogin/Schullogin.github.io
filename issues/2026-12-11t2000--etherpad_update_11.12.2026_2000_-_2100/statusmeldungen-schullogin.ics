@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-11T2000--Etherpad_Update_(11.12.2026,_2000_-_2100).md@Schullogin.github.io
-DTSTAMP:20261211T150157Z
+DTSTAMP:20261211T201425Z
 DTSTART:20261211T200000Z
 DURATION:PT1H
-SUMMARY:Etherpad: Update (11.12.2026\, 20:00 - 21:00)
-DESCRIPTION:Am 11.12.2026 im Zeitraum zwischen 20:00 - 21:00 updaten wir Etherpad auf die neueste Version.\nHierbei wird der Zugriff auf den Dienst für voraussichtlich nur wenige Minuten unterbrochen sein.\n
+SUMMARY:Etherpad: Update (11.12.2026\, 20:00 - 22:00) VERLÄNGERT 
+DESCRIPTION:Update Der Updatezeitraum wird verlängert durch ein kurzfristig erschienene Bugfix-Version von Etherpad. Wir prüfen die neue Version und installieren diese bei Kompatibilität bis 22:00 Uhr.\nUrsprüngliche Nachricht Am 11.12.2026 im Zeitraum zwischen 20:00 - 21:00 updaten wir Etherpad auf die neueste Version.\nHierbei wird der Zugriff auf den Dienst für voraussichtlich nur wenige Minuten unterbrochen sein.\n
 URL:https://Schullogin.github.io/issues/2026-12-11t2000--etherpad_update_11.12.2026_2000_-_2100/
 LOCATION:https://Schullogin.github.io
 STATUS:TENTATIVE
