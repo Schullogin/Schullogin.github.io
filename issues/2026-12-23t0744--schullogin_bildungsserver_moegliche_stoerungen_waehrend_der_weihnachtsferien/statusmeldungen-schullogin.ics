@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Verfügbarkeit digitaler Dienste für Schulen in Sachsen//cState//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-23T0744--Schullogin_Bildungsserver_Moegliche_Stoerungen_waehrend_der_Weihnachtsferien.md@Schullogin.github.io
+DTSTAMP:20261216T125140Z
+DTSTART:20261223T074400Z
+DURATION:PT1H
+SUMMARY:Schullogin/Bildungsserver: Mögliche Störungen während der Weihnachtsferien
+DESCRIPTION:Während der Weihnachtsferien kann es im Zeitraum 23.12.2026 bis 03.01.2027 vereinzelt zu Störungen oder Abschaltungen von Schullogin oder einzelnen Diensten von Schullogin sowie dem Sächsischen Bildungsserver kommen. Sollte dies eintreffen\, informieren wir Sie auf dieser Statusseite.\n
+URL:https://Schullogin.github.io/issues/2026-12-23t0744--schullogin_bildungsserver_moegliche_stoerungen_waehrend_der_weihnachtsferien/
+LOCATION:https://Schullogin.github.io
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
