@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Verfügbarkeit digitaler Dienste für Schulen in Sachsen//cState//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-14T0800--Schullogin_Vereinzelt_Probleme_beim_Login.md@Schullogin.github.io
+DTSTAMP:20261216T072943Z
+DTSTART:20261214T080000Z
+DURATION:PT1H
+SUMMARY:Schullogin: Vereinzelt Probleme beim Login
+DESCRIPTION:Derzeit haben einzelne Nutzende Probleme beim Login bei Schullogin. Uns wurden bislang ausschließlich Fälle aus Leizig gemeldet. Bei den Betroffenen erscheint trotz Eingabe korrekter Zugangsdaten die Fehlermeldung “500 Internal Server Error“. Wir suchen derzeit nach der Ursache des Problems\n
+URL:https://Schullogin.github.io/issues/2026-12-14t0800--schullogin_vereinzelt_probleme_beim_login/
+LOCATION:https://Schullogin.github.io
+CATEGORIES:DISRUPTED
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
