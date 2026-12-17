@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Verfügbarkeit digitaler Dienste für Schulen in Sachsen//cState//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29T1000--Schullogin_Bildungsserver_Wartung_der_Firewall_am_29.12.2026.md@Schullogin.github.io
+DTSTAMP:20261217T081030Z
+DTSTART:20261229T100000Z
+DURATION:PT1H
+SUMMARY:Schullogin/Bildungsserver: Wartung der Firewall am 29.12.2026
+DESCRIPTION:Am 29.12.2026 erfolgt eine Wartung der Firewall des sächsischen Bildungsservers. An diesem Tag werden die alten IP-Adressen der Firewall selbst auf den neuen Adressbereich umgestellt. Dies ist die letzte Umstellung und damit der Abschluß der Umstellungsphase aller IP-Adressen des SBS-Serverclusters.\nEs ist an diesem Tag ab 10:00 Uhr mit mehreren Komplettausfällen der Netzwerkverbindungen zu allen Servern für jeweils einige Minuten zu rechnen.\nBitte beachten Sie\, das nach erfolgreicher Umstellung auch alle Nutzer eines VPN-Zuganges einen neuen Zugangsschlüssel (Zertifikat) erhalten. Die bisherigen VPN-Zugänge sind an die alte IP-Adresse gebunden und werden nach der Umstellung nicht mehr funktionieren.\nWir werden alle VPN-Nutzer nach der Umstellung gesondert informieren.\nVielen Dank für Ihr Verständnis\, ein frohes Fest und einen guten Rutsch ins neue Jahr wünscht das Team des SBS.\n
+URL:https://Schullogin.github.io/issues/2026-12-29t1000--schullogin_bildungsserver_wartung_der_firewall_am_29.12.2026/
+LOCATION:https://Schullogin.github.io
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
