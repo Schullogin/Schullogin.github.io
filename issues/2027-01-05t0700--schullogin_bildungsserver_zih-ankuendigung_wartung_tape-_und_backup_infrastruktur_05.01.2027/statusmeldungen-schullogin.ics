@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Verfügbarkeit digitaler Dienste für Schulen in Sachsen//cState//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-05T0700--Schullogin_Bildungsserver_[ZIH-Ankuendigung]_Wartung_Tape-_und_Backup_Infrastruktur_(05.01.2027.md@Schullogin.github.io
+DTSTAMP:20261217T081614Z
+DTSTART:20270105T070000Z
+DURATION:PT1H
+SUMMARY:Schullogin/Bildungsserver: [ZIH-Ankündigung] Wartung Tape- und Backup Infrastruktur (05.01.2027
+DESCRIPTION:Die gesamte Backup- und Tape-Infrastruktur wird heruntergefahren. Mit Störungen bei Schullogin sowie dem Sächsischen Bildungsservers ist nicht zu rechnen.\nGründe:\nWartung Tape-Libraries Updates und Sicherheitspatches Backup-Server und Library-Manager Systempflege der beteiligten Virtualisierungsinfrastruktur Folgende Dienste sind eingeschränkt oder nicht verfügbar:\nBackup Restore Archivierung SLUB-LZA HSM Bitte sehen Sie in diesem Zeitraum von Nachfragen zu Nichtverfügbarkeiten ab.\nZeitraum: 05.01.2027 07:00 - 05.01.2027 16:00\n
+URL:https://Schullogin.github.io/issues/2027-01-05t0700--schullogin_bildungsserver_zih-ankuendigung_wartung_tape-_und_backup_infrastruktur_05.01.2027/
+LOCATION:https://Schullogin.github.io
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
