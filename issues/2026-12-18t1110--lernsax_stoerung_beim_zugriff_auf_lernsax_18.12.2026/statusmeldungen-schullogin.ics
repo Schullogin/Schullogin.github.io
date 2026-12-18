@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Verfügbarkeit digitaler Dienste für Schulen in Sachsen//cState//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18T1110--LernSax_Stoerung_beim_Zugriff_auf_LernSax_(18.12.2026).md@Schullogin.github.io
+DTSTAMP:20261218T103045Z
+DTSTART:20261218T111000Z
+DURATION:PT1H
+SUMMARY:LernSax: Störung beim Zugriff auf LernSax (18.12.2026)
+DESCRIPTION:Lernsax.de ist aktuell Ziel eines DDoS-Angriffs und dadurch teilweise nicht erreichbar. Wir sind dabei\, mit IBH entsprechende Maßnahmen abzustimmen und umzusetzen. Zur Dauer der Störung können wir zum jetztigen Zeitpunkt noch nichts sagen. Wir melden uns\, sobald es weitere Informationen gibt.\n
+URL:https://Schullogin.github.io/issues/2026-12-18t1110--lernsax_stoerung_beim_zugriff_auf_lernsax_18.12.2026/
+LOCATION:https://Schullogin.github.io
+CATEGORIES:DISRUPTED
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
