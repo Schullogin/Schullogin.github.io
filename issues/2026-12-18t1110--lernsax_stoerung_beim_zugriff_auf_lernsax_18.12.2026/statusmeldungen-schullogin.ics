@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-18T1110--LernSax_Stoerung_beim_Zugriff_auf_LernSax_(18.12.2026).md@Schullogin.github.io
-DTSTAMP:20261218T103045Z
+DTSTAMP:20261218T153535Z
 DTSTART:20261218T111000Z
-DURATION:PT1H
+DTEND:20261218T163000Z
 SUMMARY:LernSax: Störung beim Zugriff auf LernSax (18.12.2026)
-DESCRIPTION:Lernsax.de ist aktuell Ziel eines DDoS-Angriffs und dadurch teilweise nicht erreichbar. Wir sind dabei\, mit IBH entsprechende Maßnahmen abzustimmen und umzusetzen. Zur Dauer der Störung können wir zum jetztigen Zeitpunkt noch nichts sagen. Wir melden uns\, sobald es weitere Informationen gibt.\n
+DESCRIPTION:Lernsax.de ist aktuell Ziel eines DDoS-Angriffs und dadurch teilweise nicht erreichbar. Wir sind dabei\, mit IBH entsprechende Maßnahmen abzustimmen und umzusetzen. Zur Dauer der Störung können wir zum jetztigen Zeitpunkt noch nichts sagen. Wir melden uns\, sobald es weitere Informationen gibt.\nUpdate 16:30 Uhr:\nDie vorgenommenen Maßnahmen greifen und die betriebsbehindernde Störung ist entsprechend beendet.\n
 URL:https://Schullogin.github.io/issues/2026-12-18t1110--lernsax_stoerung_beim_zugriff_auf_lernsax_18.12.2026/
 LOCATION:https://Schullogin.github.io
 CATEGORIES:DISRUPTED
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
