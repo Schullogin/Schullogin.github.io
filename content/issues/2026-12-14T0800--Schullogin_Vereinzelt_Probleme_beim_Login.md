@@ -11,4 +11,4 @@ affected:
 section: issue
 ---
 
-Derzeit haben einzelne Nutzende Probleme beim Login bei Schullogin. Uns wurden bislang ausschließlich Fälle aus Leizig gemeldet. Bei den Betroffenen erscheint trotz Eingabe korrekter Zugangsdaten die Fehlermeldung "500 Internal Server Error“. Wir suchen derzeit nach der Ursache des Problems
+Derzeit haben einzelne Nutzende Probleme beim Login bei Schullogin. Uns wurden bislang ausschließlich Fälle aus Leipzig gemeldet. Bei den Betroffenen erscheint trotz Eingabe korrekter Zugangsdaten die Fehlermeldung "500 Internal Server Error“. Wir suchen derzeit nach der Ursache des Problems
