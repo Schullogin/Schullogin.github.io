@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-23T0744--Schullogin_Bildungsserver_Moegliche_Stoerungen_waehrend_der_Weihnachtsferien.md@Schullogin.github.io
-DTSTAMP:20261219T170930Z
+DTSTAMP:20261221T103514Z
 DTSTART:20261223T074400Z
 DURATION:PT1H
 SUMMARY:Schullogin/Bildungsserver: Mögliche Störungen während der Weihnachtsferien
