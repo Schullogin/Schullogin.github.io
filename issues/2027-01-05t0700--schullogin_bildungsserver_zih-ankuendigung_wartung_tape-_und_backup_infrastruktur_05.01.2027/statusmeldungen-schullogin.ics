@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-01-05T0700--Schullogin_Bildungsserver_[ZIH-Ankuendigung]_Wartung_Tape-_und_Backup_Infrastruktur_(05.01.2027.md@Schullogin.github.io
-DTSTAMP:20261221T110034Z
+DTSTAMP:20261222T093237Z
 DTSTART:20270105T070000Z
 DURATION:PT1H
 SUMMARY:Schullogin/Bildungsserver: [ZIH-Ankündigung] Wartung Tape- und Backup Infrastruktur (05.01.2027

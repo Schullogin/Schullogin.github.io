@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-14T0800--Schullogin_Vereinzelt_Probleme_beim_Login.md@Schullogin.github.io
-DTSTAMP:20261221T110034Z
+DTSTAMP:20261222T093237Z
 DTSTART:20261214T080000Z
-DURATION:PT1H
+DTEND:20261221T180000Z
 SUMMARY:Schullogin: Vereinzelt Probleme beim Login
-DESCRIPTION:Derzeit haben einzelne Nutzende Probleme beim Login bei Schullogin. Uns wurden bislang ausschließlich Fälle aus Leipzig gemeldet. Bei den Betroffenen erscheint trotz Eingabe korrekter Zugangsdaten die Fehlermeldung “500 Internal Server Error“. Wir suchen derzeit nach der Ursache des Problems\n
+DESCRIPTION:Derzeit haben einzelne Nutzende Probleme beim Login bei Schullogin. Uns wurden bislang ausschließlich Fälle aus Leipzig gemeldet. Bei den Betroffenen erscheint trotz Eingabe korrekter Zugangsdaten die Fehlermeldung “500 Internal Server Error“. Wir suchen derzeit nach der Ursache des Problems\nUpdate 22.12.2026 Wir haben am 21.12. mehrere Optimierungen vorgenommen und bislang positive Rückmeldung von allen Betroffenen erhalten. Wir bitten die Störungen zu entschuldigen und wünschen nun einen guten Start in die Weihnachtsferien.\n
 URL:https://Schullogin.github.io/issues/2026-12-14t0800--schullogin_vereinzelt_probleme_beim_login/
 LOCATION:https://Schullogin.github.io
 CATEGORIES:DISRUPTED
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
