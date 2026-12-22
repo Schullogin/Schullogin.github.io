@@ -16,4 +16,4 @@ Derzeit haben einzelne Nutzende Probleme beim Login bei Schullogin. Uns wurden b
 
 # Update 22.12.2026
 
-Wir haben am 20.12. mehrere Optimierungen vorgenommen und bislang positive Rückmeldung von allen Betroffenen erhalten. Wir bitten die Störungen zu entschuldigen und wünschen nun einen guten Start in die Weihnachtsferien.
+Wir haben am 21.12. mehrere Optimierungen vorgenommen und bislang positive Rückmeldung von allen Betroffenen erhalten. Wir bitten die Störungen zu entschuldigen und wünschen nun einen guten Start in die Weihnachtsferien.
