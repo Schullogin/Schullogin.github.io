@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-11-26T1000--Dateiablage_Ausfall_26.11.2026.md@Schullogin.github.io
-DTSTAMP:20261222T093237Z
-DTSTART:20261126T100000Z
-DURATION:PT1H
+DTSTAMP:20261223T064106Z
+DTSTART:20261120T100800Z
+DTEND:20261207T100000Z
 SUMMARY:Dateiablage: Störung 26.11.2026
-DESCRIPTION:Update 26.11.2026\, 15:00 Uhr Ursache der Störungen ist ein gestiegenes Nutzungsaufkommen.\nAls erste Maßnahmen wurde die Nextcloud-Software geupdated und Optimierungen durchgeführt.\nWir beobachten die Auslastung weiterhin.\nUrsprüngliche Nachricht Der Zugriff auf die Dateiablage (Nextcloud) ist aktuell zeitweise gestört.\nWir arbeiten an der Analyse und Behebung des Problems.\n
+DESCRIPTION:Update 23.12.2026\, 07:30 Uhr Wir haben am 07.12. Optimierungen durchgeführt\, die die Probleme behoben haben.\nUpdate 26.11.2026\, 15:00 Uhr Ursache der Störungen ist ein gestiegenes Nutzungsaufkommen.\nAls erste Maßnahmen wurde die Nextcloud-Software geupdated und Optimierungen durchgeführt.\nWir beobachten die Auslastung weiterhin.\nUrsprüngliche Nachricht Der Zugriff auf die Dateiablage (Nextcloud) ist aktuell zeitweise gestört.\nWir arbeiten an der Analyse und Behebung des Problems.\n
 URL:https://Schullogin.github.io/issues/2026-11-26t1000--dateiablage_ausfall_26.11.2026/
 LOCATION:https://Schullogin.github.io
 CATEGORIES:DISRUPTED
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
